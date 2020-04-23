@@ -8,7 +8,7 @@
 ## Ảo hóa máy chủ
 ### Ảo hóa máy chủ là gì?
 * Hiểu đơn giản thì ảo hóa máy chủ là tạo ra một phiên bản ảo của máy chủ bằng các phân chia phần cứng máy chủ thành 2 hoặc nhiều phân đoạn. Mỗi phân đoạn này hoạt động như một môi trường độc lập của riêng nó 
-* Ảo hóa máy chủ cho phép chạy nhiều hệ điều hành giống hoặc khác nhau, hoàn toàn độc lập, tách biệt với nhau trên cùng một phần cứng máy chủ 
+* Cho phép chạy nhiều hệ điều hành giống hoặc khác nhau, hoàn toàn độc lập, tách biệt với nhau trên cùng một phần cứng máy chủ 
 
 ***
 ![virtualization server](https://github.com/Huongnt3105/Technology/blob/master/images/virtualization_server.png)
