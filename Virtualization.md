@@ -52,3 +52,9 @@ Một số concept được sử dụng trong ảo hóa máy chủ
   * Công nghệ ảo hóa yêu cầu các máy chủ cấu hình mạnh
   * Có thể không được support bởi tất cả các phần mềm
   * Xem xét vấn đề license của phần mềm (vd VMWare)
+## Các kiểu ảo hóa máy chủ
+Xét về kiến trúc hệ thống, ảo hóa máy chủ có thể được chia thành 2 kiểu sau 
+1. Bare-metal based 
+
+2. Hosted based
+ 
