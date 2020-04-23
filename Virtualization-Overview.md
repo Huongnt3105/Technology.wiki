@@ -52,9 +52,25 @@ Một số concept được sử dụng trong ảo hóa máy chủ
   * Công nghệ ảo hóa yêu cầu các máy chủ cấu hình mạnh
   * Có thể không được support bởi tất cả các phần mềm
   * Xem xét vấn đề license của phần mềm (vd VMWare)
-## Các kiểu ảo hóa máy chủ
-Xét về kiến trúc hệ thống, ảo hóa máy chủ có thể được chia thành 2 kiểu sau 
-1. Bare-metal based 
-
-2. Hosted based
- 
+## Phân loại hypervisor
+Hypervisor thường được chia thành 2 kiểu:
+1. Bare-metal hypervisor: Lớp hypervisor được run trực tiếp trên phần cứng để quản lý các guest OS, truy nhập trực tiếp tới các tài nguyên phần cứng mà không thông qua hệ điều hành của server
+* Một số cách gọi khác: Native hypervisor
+* VD: VMWare ESXi, Hyper-V, Xen, KVM-Qemu
+2. Hosted based: được cài đặt và hoạt động như một phần mềm thông thường đặt trên hệ điều hành của server, việc truy nhập tới tài nguyên phần cứng cần đi qua lớp OS của server 
+* VD: Qemu, VMWare workstation...
+| So sánh                   | Bare-metal hypervisor                                 | Hosted hypervisor                                                                                           
+|---------------------------|-------------------------------------------------------|--------------------------------------------------------------------|
+| `Virtualization type`     | `Hardware virtualization`                             | `Software virtualization`                                          |                  
+|---------------------------|-------------------------------------------------------|--------------------------------------------------------------------|
+| `Hypervisor Purpose`      | `Được sử dụng trên các server có mục đích duy nhất`   | `Sử dụng trên server cung cấp một loạt các phần mềm ứng dụng khác` | 
+|                           |                                                       | `Không thể sử dụng 100% tài nguyên phần cứng cho các VM`           | 
+|---------------------------|-------------------------------------------------------|--------------------------------------------------------------------|
+| `Ưu điểm`                 | `- Hiệu năng tốt hơn, khả năng mở rộng và ổn định`    | `Tương thích tốt hơn với phần cứng server`                         | 
+|                           | `- Không phụ thuộc vào OS của server`                 |                                                                    | 
+|                           | `- Khi 1 VM/guest OS có vấn đề `                      |                                                                    | 
+|                           | `không gây ảnh hưởng đến các VM khác trên cùng server`|                                                                    |  
+|---------------------------|-------------------------------------------------------|--------------------------------------------------------------------|
+| `Nhược điểm`              | `Các phần cứng hỗ trợ bị giới hạn`                    | `- Tăng overhead gây ảnh hưởng đến hiệu năng                       | 
+|                           |                                                       | `- Các hoạt động của hypervisor hoàn toàn phụ thuộc vào OS server` | 
+|                           |                                                       | `- Khi base OS có vấn đề sẽ gây ảnh hướng toàn hệ thống`           | 
